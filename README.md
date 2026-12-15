@@ -1,11 +1,11 @@
-# Hi, I’m Daneyal
+# Hello!
 
-I’m a fifth-year software engineering student at Linköping University in Sweden. I like working on the parts of a project that users notice, from the clues in a football game to the way a library displays documentation.
+I’m a M.Sc software engineering student at Linköping University in Sweden. I like working on the parts of a project that users notice, from the clues in a football game to the way a library displays documentation.
 
 ## Open source · Storybook
 
-- **[Markdown in JSDoc descriptions · #36612](https://github.com/storybookjs/storybook/pull/36612)** — I updated Storybook’s documentation table so parameter and return descriptions render Markdown. I added regression tests to catch the original formatting bug.
-- **[Viewport settings during upgrades · #37851](https://github.com/storybookjs/storybook/pull/37851)** — I implemented a warning and tests for a removed viewport setting. A maintainer built on the PR and replaced the warning with an automatic migration. The discussion shows why scanning every story on startup was too expensive.
+- **[Markdown in JSDoc descriptions · #36612](https://github.com/storybookjs/storybook/pull/36612)** - I updated Storybook’s documentation table so parameter and return descriptions render Markdown. I added regression tests to catch the original formatting bug.
+- **[Viewport settings during upgrades · #37851](https://github.com/storybookjs/storybook/pull/37851)** - I implemented a warning and tests for a removed viewport setting. A maintainer built on the PR and replaced the warning with an automatic migration. The discussion shows why scanning every story on startup was too expensive.
 
 ## Selected projects
 
