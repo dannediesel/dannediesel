@@ -1,6 +1,6 @@
 # Hello!
 
-I’m a M.Sc software engineering student at Linköping University in Sweden. I like working on the parts of a project that users notice, from the clues in a football game to the way a library displays documentation.
+I’m a M.Sc software engineering student at Linköping University in Sweden. I'll work on my own projects/contributions & upload them here :)
 
 ## Open source · Storybook
 
