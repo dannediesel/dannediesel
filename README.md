@@ -1,6 +1,6 @@
 [![Se min portfolio på svenska](./portfolio.webp)](https://dannediesel.github.io/?lang=sv)
 
-# Hello!
+
 
 I’m a M.Sc software engineering student at Linköping University in Sweden. I'll work on my own projects/contributions & upload them here :)
 
