@@ -1,4 +1,4 @@
-[![Se min portfolio på svenska](./portfolio.webp)](https://dannediesel.github.io/?lang=sv)
+[![View my portfolio](./portfolio.webp)](https://dannediesel.github.io/)
 
 
 
@@ -10,6 +10,12 @@ I’m a M.Sc software engineering student at Linköping University in Sweden. I'
 - **[Viewport settings during upgrades · #37851](https://github.com/storybookjs/storybook/pull/37851)** - I implemented a warning and tests for a removed viewport setting. A maintainer built on the PR and replaced the warning with an automatic migration. The discussion shows why scanning every story on startup was too expensive.
 
 ## My projects
+
+### [Jobfolio](https://github.com/dannediesel/jobfolio) · [Try the demo](https://dannediesel.github.io/jobfolio.html)
+
+I built Jobfolio to track job applications in Chrome and Edge. It recognizes the same listing across different links on supported job sites, so you can keep your notes and follow-ups on one card. The extension stores everything locally in your browser.
+
+**TypeScript · React · Manifest V3 · IndexedDB**
 
 ### [Swedle](https://github.com/dannediesel/Swedle) · [Play online](https://swedle.vercel.app/)
 
