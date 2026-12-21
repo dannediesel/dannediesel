@@ -25,6 +25,6 @@ Can you identify a Swedish international footballer in eight guesses? The server
 
 ### [Elemental Tower Defense](https://github.com/dannediesel/Elemental-Tower-Defense) · [Play in your browser](https://dannediesel.github.io/Elemental-Tower-Defense/) · [Windows download](https://github.com/dannediesel/Elemental-Tower-Defense/releases/download/v1.0.0/ElementalTowerDefense-Windows-x64.zip)
 
-Defend the Heartstone across six maps. Each element changes how the others work, so placing a Water tower can matter more than adding another damage dealer. The game keeps combat rules separate from the board rendering and menus.
+Elemental Tower Defense is a 2D strategy game I co-developed in Godot. Players build, upgrade and combine elemental towers to defend against waves of enemies across six maps. The game features six elemental tower types and 15 unique tower combinations.
 
 **Godot · GDScript · GitHub Actions**
