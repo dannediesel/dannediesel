@@ -19,7 +19,7 @@ I started losing track of all my job applications, so I decided to build my own 
 
 ### [Swedle](https://github.com/dannediesel/Swedle) · [Play online](https://swedle.vercel.app/)
 
-Can you identify a Swedish international footballer in eight guesses? The server picks the same player for everyone each day and keeps each person’s guesses separate. You can also play a friend or start a practice round.
+Swedle is a daily football guessing game I built for my Advanced Web Programming course at Linköping University. You get eight tries to identify a player from Sweden’s men’s national team. Each guess gives you clues about the mystery player, like whether he’s younger than your pick or has played for the same club.
 
 **TypeScript · React · Express · PostgreSQL · Prisma**
 
