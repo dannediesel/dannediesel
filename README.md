@@ -13,7 +13,7 @@ I’m a M.Sc software engineering student at Linköping University in Sweden. I'
 
 ### [Jobfolio](https://github.com/dannediesel/jobfolio) · [Try the demo](https://dannediesel.github.io/jobfolio.html)
 
-I built Jobfolio to track job applications in Chrome and Edge. It recognizes the same listing across different links on supported job sites, so you can keep your notes and follow-ups on one card. The extension stores everything locally in your browser.
+I started losing track of all my job applications, so I decided to build my own browser extension to keep everything organized. It was also a good opportunity to learn how browser extensions work, something I hadn't tried before.
 
 **TypeScript · React · Manifest V3 · IndexedDB**
 
