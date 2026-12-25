@@ -11,7 +11,7 @@ I’m a M.Sc software engineering student at Linköping University in Sweden. I'
 
 ## My projects
 
-### [Jobfolio](https://github.com/dannediesel/jobfolio) · [Try the demo](https://dannediesel.github.io/jobfolio.html)
+### [Tabphase](https://github.com/dannediesel/tabphase) · [Website](https://dannediesel.github.io/tabphase/) · [Try the demo](https://dannediesel.github.io/tabphase.html)
 
 I started losing track of all my job applications, so I decided to build my own browser extension to keep everything organized. It was also a good opportunity to learn how browser extensions work, something I hadn't tried before.
 
